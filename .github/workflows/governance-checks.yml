@@ -33,4 +33,4 @@ jobs:
 
       - name: Run AI Governance unit tests
         run: |
-          pytest -v
+          python -m pytest -v
